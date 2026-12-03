@@ -7,8 +7,8 @@
   - 套件未到货即完成制卡，12/7 到货只剩 插卡→上电→`npu-smi info`
 - 卡住过：
   - 「在线制卡」反复写入出错 → 改**本地制卡**（先下载完整 .img.xz 再刷）后成功；判定为在线下载流中断，不是卡/读卡器故障
-- 仓库 commit：（本次提交 `docs: week1 plan + progress ledger`）
-- 明日第一件事：Da Vinci 笔记 v1（Cube/Vector/Scalar、AI Core 内部结构、与 GPU SM 对比）+ 提交 `WEEK1_PLAN.md`
+- 仓库 commit：`ded919a`（docs: week1 progress）
+- 明日第一件事：Da Vinci 笔记 v1（Cube/Vector/Scalar、AI Core 内部结构、与 GPU SM 对比）
 
 ---
 
